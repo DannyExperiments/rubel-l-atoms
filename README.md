@@ -1,6 +1,9 @@
 # Rubel's L-atoms on the disk
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21803853.svg)](https://doi.org/10.5281/zenodo.21803853)
+[![Verify public evidence](https://github.com/DannyExperiments/rubel-l-atoms/actions/workflows/verify.yml/badge.svg)](https://github.com/DannyExperiments/rubel-l-atoms/actions/workflows/verify.yml)
+[![PDF build](https://github.com/DannyExperiments/rubel-l-atoms/actions/workflows/pdf.yml/badge.svg)](https://github.com/DannyExperiments/rubel-l-atoms/actions/workflows/pdf.yml)
+[![Partial logical-core Lean check](https://github.com/DannyExperiments/rubel-l-atoms/actions/workflows/logical-core.yml/badge.svg)](https://github.com/DannyExperiments/rubel-l-atoms/actions/workflows/logical-core.yml)
 
 [Paper (PDF)](paper/manuscript.pdf) ·
 [TeX source](paper/manuscript.tex) ·
