@@ -1,11 +1,15 @@
 # Rubel's L-atoms on the disk
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21803853.svg)](https://doi.org/10.5281/zenodo.21803853)
+
 [Paper (PDF)](paper/manuscript.pdf) ·
 [TeX source](paper/manuscript.tex) ·
 [Problems and proof](proof/PROBLEM_AND_PROOF.md) ·
 [Mathematical audit](audits/MATHEMATICAL_AUDIT.md) ·
 [Literature audit](audits/LITERATURE_PRIORITY_AUDIT.md) ·
-[Reproduce](REPRODUCIBILITY.md)
+[Reproduce](REPRODUCIBILITY.md) ·
+[Release v1.0.0](https://github.com/DannyExperiments/rubel-l-atoms/releases/tag/v1.0.0) ·
+[DOI](https://doi.org/10.5281/zenodo.21803853)
 
 This repository proves that a nonconstant analytic function on the unit disk
 is an L-atom exactly when it is univalent, answering Function Theory Problem
@@ -86,7 +90,7 @@ classical mechanisms, not as a second independent general theorem.
   exact report of the missing complex-analysis infrastructure.
 - [`scripts/`](scripts/) — dependency-free integrity and evidence-bundle
   verification.
-- [`release/`](release/) — draft immutable-release notes and deterministic
+- [`release/`](release/) — immutable-release notes and deterministic
   evidence bundle.
 
 ## Authorship and AI disclosure
