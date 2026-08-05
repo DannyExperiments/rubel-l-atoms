@@ -21,7 +21,7 @@ The manifest and checksum ledger exclude themselves, build caches, and Git metad
 | `REPRODUCIBILITY.md` | 1293 | `422fc1a9fb96c940722df472ba7c89fb303d76aeff7929e482fdb47cac625eb5` |
 | `SECURITY.md` | 384 | `23bba7ef74a2cd47f5fe74d473dac09a56dce120297650483bf416c1ed6b048b` |
 | `STATUS.md` | 2922 | `2d07c301fd509c6ac0670ac4199740eabb557f3e8b1666015dabd8c5ac27813a` |
-| `audits/FINAL_MANUSCRIPT_AUDIT.md` | 1244 | `c4e34cdc2decabfb7bfd06a4a3e2698450996495b8573b8b8d5d8228fc845f76` |
+| `audits/FINAL_MANUSCRIPT_AUDIT.md` | 1257 | `1e7e627ee21dc36b3636400723777d162d59573b9dc0a40cce584103418dcacd` |
 | `audits/LITERATURE_PRIORITY_AUDIT.md` | 1891 | `5a199746abae89e22c631cd66ac6a6bc627c93cfd8060979f58fb8a829ada191` |
 | `audits/MATHEMATICAL_AUDIT.md` | 1976 | `57532338c894580671804f104a866b192ad5dc06dcc9e52ec0a7db936813a8dc` |
 | `formalization/BUILD_LOG.txt` | 783 | `fe966d294e2c0e7d6dbf29eb9775b3c362592a4b6c8bd73614533105ebb855f0` |
@@ -42,7 +42,7 @@ The manifest and checksum ledger exclude themselves, build caches, and Git metad
 | `paper/manuscript.tex` | 27392 | `d76a606d85f3de1a34990b13ded7587c2e4f72d393c3d442aad958d29578af87` |
 | `paper/references.bib` | 1531 | `aeed239dc9079e6e3b11b8ef004ae7738d42d0dc7f174557d8173619e093bd1c` |
 | `proof/PROBLEM_AND_PROOF.md` | 3392 | `0c4a3c75127afbdf128e2be2f4e723e6e6f6046adca03eea7d98fca061288ab8` |
-| `release/EVIDENCE_BUNDLE.zip` | 427590 | `aa3348d36ccb4506cf714361dbd6c5357b2513b2f310d87906a2949dd40bf81d` |
+| `release/EVIDENCE_BUNDLE.zip` | 427592 | `1feaab7d2422113d1201bc51708b1f1bc7666199bb7fbd8b682c800656b54719` |
 | `release/RELEASE_NOTES_v1.0.0.md` | 1195 | `2e02ff4a3041451b17b17722c4d4d3ef1d8bb5939a1fdf94cf4b1e9209933f03` |
 | `scripts/build_evidence_bundle.py` | 2288 | `460fdec64cb583907b893b338489e3863f416b0aa5c68e30d3c1100aa91959bc` |
 | `scripts/freeze_manifest.py` | 1532 | `ab29a17b736a8774ea2505a16e8f3c98e7fb53e9e97cf82f0bcfcdd2cdfd0b5b` |

@@ -21,7 +21,7 @@ contains no author entry, unresolved citation, unresolved reference,
 overfull box, clipping, overlap, or malformed equation according to the
 frozen build and preflight records.
 
-This public candidate also verifies the copied TeX, PDF, bibliography, Lean
-source, deterministic evidence bundle, manifest, and checksum ledger. A
-fresh independent PDF rebuild is delegated to the repository's CI because a
-TeX engine is not installed in the present local environment.
+The public release preserves the audited TeX, PDF, bibliography, and Lean
+source bytes. Its deterministic evidence bundle, manifest, and checksum
+ledger pass the repository verifier. GitHub Actions has also completed the
+protected clean PDF rebuild and partial logical-core Lean check successfully.
