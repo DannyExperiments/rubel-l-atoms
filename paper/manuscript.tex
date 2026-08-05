@@ -1,0 +1,383 @@
+\documentclass[a4paper]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{microtype}
+\usepackage[backend=biber,style=alphabetic,maxnames=99]{biblatex}
+\addbibresource{references.bib}
+\defbibheading{bibliography}[\refname]{\section*{#1}}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Rubel's L-atoms on the disk and a several-variable counterexample},pdfsubject={Function Theory Problems 5.55 and 2.56}}
+
+\newcommand{\D}{\mathbb D}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Ocal}{\mathcal O}
+\newcommand{\Mcal}{\mathcal M}
+\newcommand{\card}[1]{\#\{#1\}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title[Rubel's L-atoms and a counterexample]{Rubel's L-atoms on the disk and a several-variable counterexample}
+
+\begin{document}
+
+\begin{abstract}
+We prove that a nonconstant analytic function on the unit disk is an L-atom if and only if it is univalent, answering Problem~5.55 proposed by Rubel.
+Under the natural compact-escape analogue on \(\C^n\), the monomials \(z_1\cdots z_k\), \(2\le k\le n\), are L-atoms but are not automorphism coordinates, so \(z_1z_2\) gives a negative answer to Hayman--Lingham Problem~2.56 for every \(n\ge2\).
+The disk existence engine is established Arakelian-type approximation, most directly Kalmes and Nie\ss's Lemma~2; for completeness, we retain the ordinary Runge--Rouch\'e construction for prescribed analytic perturbations.
+The several-variable argument uses compact inverse tubes, Liouville rigidity on nonzero monomial fibers, descent through an entire section, and a differential obstruction.
+The disk theorem has the qualified priority status stated below, while the several-variable counterexample is presented only as an apparently unrecorded named-problem application of classical mechanisms; absolute historical priority is not claimed.
+\end{abstract}
+
+\maketitle
+
+\section{The two problems and their answers}
+
+Let \(\D=\{z\in\C:|z|<1\}\).  For \(h\in\Ocal(\D)\), put \(G_h=h(\D)\).  If \((z_n)\subset\D\) and \(|z_n|\to1\), then \(h\) has the \emph{L-property} on \((z_n)\) when
+\[
+ \card{n:h(z_n)\in K}<\infty
+ \qquad\text{for every compact }K\subseteq G_h.
+\]
+An ordered pair \((f,g)\in\Ocal(\D)^2\) is an \emph{ordered L-pair} if, on every sequence with \(|z_n|\to1\), the L-property for \(f\) implies the L-property for \(g\).  A nonconstant \(\alpha\in\Ocal(\D)\) is an \emph{L-atom} if every \(f\in\Ocal(\D)\) for which \((f,\alpha)\) is an ordered L-pair has a factorization
+\[
+ f=\phi\circ\alpha,
+ \qquad \phi\in\Ocal(G_\alpha).
+\]
+A constant first partner never has the L-property on a boundary-approaching sequence, so orderedness is vacuous and the partner is a constant pullback.  Thus constants do not affect the definition.
+
+In this notation, Problem~5.55 in the 1977 article \emph{Research Problems in Complex Analysis} by J.~M.~Anderson, K.~F.~Barth, and D.~A.~Brannan asks whether the L-atoms on \(\D\) are precisely the univalent analytic functions \cite[Problem~5.55, p.~137]{ABB1977}.  Rubel is the proposer of the problem, not a bylined author of that article.
+
+\begin{theorem}[Answer to Problem~5.55]\label{thm:main}
+For every nonconstant \(\alpha\in\Ocal(\D)\),
+\[
+ \alpha\text{ is an L-atom}
+ \quad\Longleftrightarrow\quad
+ \alpha\text{ is univalent}.
+\]
+\end{theorem}
+
+Problem~2.56 asks whether an entire function \(f\) of \(n\) complex variables is an L-atom, ``defined in a way analogous'' to the preceding definition with the disk replaced by the complex plane, if and only if there are entire functions \(f_2,\ldots,f_n\) such that \((f,f_2,\ldots,f_n)\) is an analytic automorphism of \(\C^n\) \cite[Problem~2.56, p.~43]{HaymanLingham2019}.  We use the natural exhaustion-independent convention: a sequence in \(\C^n\) approaches the boundary when it leaves every compact subset, equivalently when its Euclidean norm tends to infinity, and all L-properties are taken relative to actual images.
+
+\begin{theorem}[Answer to Problem~2.56]\label{thm:several-variable}
+Let \(n\ge2\) and \(2\le k\le n\).  Under this compact-escape convention,
+\[
+ p_k(z_1,\ldots,z_n)=z_1\cdots z_k
+\]
+is an L-atom on \(\C^n\), but it is not a coordinate of any holomorphic automorphism of \(\C^n\).  Consequently \(p_2(z)=z_1z_2\) gives a negative answer to Problem~2.56 in every dimension \(n\ge2\).
+\end{theorem}
+
+Hayman and Lingham's fiftieth-anniversary edition reported in 2019 that no progress had been communicated to its editors \cite[Problem and Update~5.55, p.~123]{HaymanLingham2019}.  The same book reports, under Problem~2.56, that Rubel could prove the corresponding one-variable entire-source result \cite[Problem~2.56, p.~43]{HaymanLingham2019}.  That earlier theorem concerns analytic functions on \(\C\), not the unit-disk boundary problem, but it is genuine prior L-atom work.
+
+The approximation mechanism used below is established.  Arakelian's theorem is the classical source \cite{Arakelian1968}; most directly, Lemma~2 of Kalmes and Nie\ss{} supplies simultaneous approximation on compact islands escaping every compact subset of a plane domain \cite[Lemma~2]{KalmesNiess2012}.  The constrained affine-surjectivization statements below follow from that machinery after the inverse-branch and Rouch\'e steps.  We retain a self-contained recursive Runge--Rouch\'e proof for prescribed perturbations and do not claim a new approximation theorem.
+
+Three documented literature searches through 5 August 2026 located no earlier publication explicitly stating Theorem~\ref{thm:main} or its compact-tube and fiber-separation assembly.  The qualified priority classification is therefore a known-general-lemma application with an apparently unrecorded exact L-atom assembly.  This is not a proof of historical priority, and absolute priority is not claimed.
+
+\section{Ordered pairs and compact tubes}
+
+For a subset \(A\) of a plane domain \(U\), write \(A\Subset U\) when the closure of \(A\) in \(\C\) is compact and contained in \(U\).
+
+\begin{lemma}[Compact-tube characterization]\label{lem:compact-tube}
+Let \(f,g\in\Ocal(\D)\) be nonconstant.  Then \((f,g)\) is an ordered L-pair if and only if
+\begin{equation}\label{eq:compact-tube}
+ f\bigl(g^{-1}(K)\bigr)\Subset G_f
+ \qquad\text{for every }K\Subset G_g.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Assume \eqref{eq:compact-tube}.  If \(g\) fails the L-property on a sequence \(|z_n|\to1\), then some compact \(K\Subset G_g\) contains infinitely many values \(g(z_n)\).  On those indices, \(f(z_n)\) lies in \(f(g^{-1}(K))\), whose closure is a compact subset of \(G_f\).  Hence \(f\) also fails the L-property.  This is the contrapositive of orderedness.
+
+Conversely, suppose that \((f,g)\) is ordered and that \eqref{eq:compact-tube} fails for some \(K\Subset G_g\).  Put \(S=f(g^{-1}(K))\), and choose a cofinal compact exhaustion
+\[
+ C_1\Subset\operatorname{int}C_2\Subset\operatorname{int}C_3\Subset\cdots,
+ \qquad \bigcup_{n\ge1}\operatorname{int}C_n=G_f.
+\]
+For \(n\ge2\), the set
+\[
+ B_n=f\bigl(g^{-1}(K)\cap\{|z|\le1-1/n\}\bigr)
+\]
+is compact in \(G_f\).  Since \(S\) is not contained in any compact subset of \(G_f\), choose \(z_n\in g^{-1}(K)\) with \(f(z_n)\notin C_n\cup B_n\).  Then \(|z_n|>1-1/n\), while the cofinality of \((C_n)\) makes \(f(z_n)\) leave every compact subset of \(G_f\).  Thus \(f\) has the L-property and \(g\) does not, contradicting orderedness.
+\end{proof}
+
+Only the forward implication is needed for Theorem~\ref{thm:main}; the converse is used in Section~\ref{sec:general}.
+
+\section{Affine surjectivization}
+
+A compact set \(L\Subset\Omega\) in a plane domain is \emph{Runge in \(\Omega\)} if no component of \(\Omega\setminus L\) is relatively compact in \(\Omega\).  We use ordinary Runge approximation in the following form: if \(L\Subset\Omega\) is compact and Runge and \(q\) is holomorphic on a neighborhood of \(L\), then for every \(\varepsilon>0\) there is \(H\in\Ocal(\Omega)\) with \(\sup_L|H-q|<\varepsilon\).  Every plane domain admits a cofinal exhaustion
+\[
+ E_1\Subset\operatorname{int}E_2\Subset\cdots,
+ \qquad \bigcup_{j\ge1}\operatorname{int}E_j=\Omega,
+\]
+by compact sets Runge in \(\Omega\).
+
+\begin{lemma}\label{lem:adjoin-disk}
+Let \(K\Subset\Omega\) be Runge, let \(U\) be a component of \(\Omega\setminus K\), and suppose \(\overline{D(a,2r)}\Subset U\).  Then \(K\cup\overline{D(a,r)}\) is Runge in \(\Omega\).
+\end{lemma}
+
+\begin{proof}
+All complement components except \(U\) are unchanged.  Put \(V=U\setminus\overline{D(a,r)}\).  If \(z\in V\cap D(a,2r)\), a radial segment joins \(z\) to the circle \(|w-a|=3r/2\) without meeting \(\overline{D(a,r)}\).  If \(z\in U\setminus D(a,2r)\), choose a path in \(U\) from \(z\) to \(a\) and stop it at its first contact with that circle.  Hence every point of \(V\) can be joined to the same circle, so \(V\) is path connected.
+
+The component \(V\) is not relatively compact in \(\Omega\).  Otherwise \(\overline V\cup\overline{D(a,r)}\) would be a compact subset of \(\Omega\) containing \(\overline U\), contrary to the Runge property of \(K\).  Thus no relatively compact complement component is created.
+\end{proof}
+
+\begin{theorem}[Prescribed-perturbation surjectivization]\label{thm:surjectivization}
+Let \(X\) be a connected Riemann surface, let \(\alpha\in\Ocal(X)\) be nonconstant and complex-valued, and put
+\[
+ \Omega=\alpha(X).
+\]
+For every \(b\in\Ocal(X)\), there exists \(H\in\Ocal(\Omega)\) such that
+\[
+ H\circ\alpha+b:X\longrightarrow\C
+\]
+is surjective.
+\end{theorem}
+
+The domain of \(H\) is the actual image \(\Omega=\alpha(X)\).  It cannot in general be replaced by an arbitrary larger domain.  For example, if \(X=\D\), \(\alpha(z)=z\), and \(b=0\), then an entire \(H\) is bounded on \(\overline\D\) and cannot map \(\D\) onto \(\C\).
+
+\begin{proof}
+By the open mapping theorem, \(\Omega\) is a plane domain.  Fix a Runge exhaustion \((E_j)\).  We recursively construct Runge compacta \(K_n\), functions \(H_n\in\Ocal(\Omega)\), and inverse-branch islands.  Set \(K_0=E_1\), \(H_0=0\), and \(\varepsilon_n=2^{-n-4}\).
+
+Suppose \(K_{n-1}\) and \(H_{n-1}\) have been chosen.  The critical points of \(\alpha\) form a discrete, hence countable, set; therefore their images are countable.  The nonempty open set \(\Omega\setminus K_{n-1}\) contains a regular value \(a_n\).  Choose \(x_n\in X\) with \(\alpha(x_n)=a_n\).  The inverse function theorem gives a local inverse branch \(s_n:W_n\to X\), with \(\alpha\circ s_n=\operatorname{id}_{W_n}\).  If \(U_n\) is the component of \(\Omega\setminus K_{n-1}\) containing \(a_n\), choose \(r_n>0\) so that
+\[
+ \overline{D(a_n,2r_n)}\Subset W_n\cap U_n.
+\]
+Write \(\overline\Delta_n=\overline{D(a_n,r_n)}\) and \(\Delta_n=D(a_n,r_n)\), and define near \(\overline\Delta_n\)
+\[
+ P_n(w)=\frac{n+1}{r_n}(w-a_n),
+ \qquad q_n(w)=P_n(w)-b(s_n(w)).
+\]
+Thus \(|P_n|=n+1\) on \(\partial\Delta_n\).
+
+By Lemma~\ref{lem:adjoin-disk}, \(L_n=K_{n-1}\cup\overline\Delta_n\) is Runge.  On disjoint neighborhoods of its two compact pieces, define \(Q_n=H_{n-1}\) near \(K_{n-1}\) and \(Q_n=q_n\) near \(\overline\Delta_n\).  Runge approximation gives \(H_n\in\Ocal(\Omega)\) such that
+\begin{equation}\label{eq:runge-estimates}
+ \sup_{K_{n-1}}|H_n-H_{n-1}|<\varepsilon_n,
+ \qquad
+ \sup_{\overline\Delta_n}|H_n-q_n|<\varepsilon_n.
+\end{equation}
+Choose \(K_n\) as a sufficiently late member of the fixed exhaustion so that
+\begin{equation}\label{eq:kn-growth}
+ K_{n-1}\cup\overline\Delta_n\cup E_n
+ \Subset\operatorname{int}K_n.
+\end{equation}
+
+For each \(C\Subset\Omega\), equation \eqref{eq:kn-growth} places \(C\) inside some \(K_N\).  The first estimate in \eqref{eq:runge-estimates} and the summability of \((\varepsilon_n)\) show that \((H_n)\) converges locally uniformly to a function \(H\in\Ocal(\Omega)\).  For every fixed island, all later corrections are controlled there, and
+\begin{equation}\label{eq:island-limit}
+ \sup_{\overline\Delta_n}|H-q_n|
+ <\sum_{k=n}^{\infty}\varepsilon_k
+ =2^{-n-3}<1.
+\end{equation}
+
+Put \(T_n(w)=H(w)+b(s_n(w))\).  Then \(|T_n-P_n|<1\) on the closed disk \(\overline\Delta_n\).  If \(|\xi|\le n\), then on the boundary of the open disk \(\Delta_n\),
+\[
+ |P_n(w)-\xi|\ge |P_n(w)|-|\xi|\ge1>|T_n(w)-P_n(w)|.
+\]
+The affine function \(P_n-\xi\) has the unique zero
+\[
+ w_\xi=a_n+\frac{r_n}{n+1}\xi,
+ \qquad |w_\xi-a_n|\le\frac{n}{n+1}r_n<r_n.
+\]
+Rouch\'e's theorem gives a zero \(w\in\Delta_n\) of \(T_n-\xi\).  For \(x=s_n(w)\),
+\[
+ H(\alpha(x))+b(x)=H(w)+b(s_n(w))=\xi.
+\]
+Thus \(\{\xi:|\xi|\le n\}\subseteq(H\circ\alpha+b)(X)\) for every \(n\), and the map is onto \(\C\).
+\end{proof}
+
+For the next corollary we use the following direct specialization of Kalmes--Nie\ss{} Lemma~2: if pairwise disjoint closed disks in a plane domain escape every compact subset, then independently prescribed holomorphic data on those disks can be approximated, with independently prescribed positive errors, by one function holomorphic on the whole domain.  Kalmes and Nie\ss{} obtain their more general statement from Arakelian approximation \cite[Lemma~2]{KalmesNiess2012}.
+
+\begin{corollary}[One surjectivizer for all bounded perturbations]\label{cor:common-H}
+Let \(\alpha\in\Ocal(\D)\) be nonconstant and put \(\Omega=\alpha(\D)\).  There exists one \(H\in\Ocal(\Omega)\) such that
+\[
+ H\circ\alpha+b:\D\longrightarrow\C
+\]
+is surjective for every \(b\in H^\infty(\D)\).
+\end{corollary}
+
+\begin{proof}
+Fix a cofinal compact exhaustion \((E_n)\) of \(\Omega\).  At stage \(n\), the complement of \(E_n\) and the finitely many preceding disks is a nonempty open set.  Choose a regular value there and shrink a local inverse-branch disk, obtaining pairwise disjoint closed disks
+\[
+ \overline\Delta_n=\overline{D(a_n,r_n)}\Subset\Omega\setminus E_n.
+\]  The disks escape every compact subset of \(\Omega\).  On \(\overline\Delta_n\), prescribe
+\[
+ P_n(w)=\frac{n}{r_n}(w-a_n).
+\]
+The cited lemma gives one \(H\in\Ocal(\Omega)\), independent of \(b\), such that
+\[
+ \sup_{\overline\Delta_n}|H-P_n|<\frac1n
+ \qquad(n\ge1).
+\]
+
+Fix \(b\in H^\infty(\D)\) and \(\xi\in\C\).  For sufficiently large \(n\),
+\[
+ n>\lVert b\rVert_\infty+|\xi|+\frac1n.
+\]
+If \(s_n\) is the inverse branch over \(\Delta_n\), then on \(\partial\Delta_n\),
+\[
+ |(H+b\circ s_n-\xi)-P_n|
+ <\frac1n+\lVert b\rVert_\infty+|\xi|
+ <n=|P_n|.
+\]
+Rouch\'e's theorem gives a zero of \(H+b\circ s_n-\xi\) in the open disk \(\Delta_n\).  Pulling it back through \(s_n\) shows that \(H\circ\alpha+b\) assumes \(\xi\).  The same \(H\) works for every bounded analytic \(b\).
+\end{proof}
+
+\section{Proof of the disk theorem}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Suppose first that \(\alpha\) is nonunivalent.  Apply Theorem~\ref{thm:surjectivization} with \(X=\D\) and \(b(z)=z\).  There is \(H\in\Ocal(G_\alpha)\) such that
+\[
+ f(z)=H(\alpha(z))+z,
+ \qquad f(\D)=\C.
+\]
+If \(\alpha\) fails the L-property on a sequence \(|z_n|\to1\), some compact \(K\Subset G_\alpha\) contains infinitely many values \(\alpha(z_n)\).  Along those indices,
+\[
+ |f(z_n)|\le\max_{w\in K}|H(w)|+1.
+\]
+Infinitely many values of \(f\) therefore lie in one closed Euclidean disk.  Since the actual range is \(G_f=\C\), that disk is compact in \(G_f\), and \(f\) fails the L-property.  This proves the contrapositive of the ordered implication, so \((f,\alpha)\) is an ordered L-pair.
+
+If \(\alpha(u)=\alpha(v)\), then \(f(u)-f(v)=u-v\).  Nonunivalence supplies distinct \(u,v\) in one fiber, and then \(f(u)\ne f(v)\).  Hence \(f\) cannot equal \(\phi\circ\alpha\) for any single-valued \(\phi\) on \(G_\alpha\).  Thus \(\alpha\) is not an L-atom.
+
+If \(\alpha\) is univalent, then \(\alpha:\D\to G_\alpha\) is biholomorphic.  For every \(f\in\Ocal(\D)\), the function \(\phi=f\circ\alpha^{-1}\) belongs to \(\Ocal(G_\alpha)\) and satisfies \(f=\phi\circ\alpha\).  Therefore \(\alpha\) is an L-atom.
+\end{proof}
+
+No properness, finite-valence hypothesis, or restriction on critical fibers is used.  Compact inverse tubes may have infinitely many components or approach the unit circle through interior asymptotic values; the uniform estimate above applies to their full inverse images.  Critical points are avoided only when selecting the auxiliary inverse islands in Theorem~\ref{thm:surjectivization}.
+
+\section{Conditional general-source consequences}\label{sec:general}
+
+This section is separate from Rubel's literal unit-disk problem.  Let \(X\) be a connected noncompact Riemann surface.  A sequence \((x_n)\) \emph{escapes the source} if it eventually leaves every compact subset of \(X\).  For analytic \(h:X\to\C\), say that \(h\) has the L-property on such a sequence when \(h(x_n)\) leaves every compact subset of its actual image \(h(X)\).  Define ordered L-pairs and L-atoms using all source-escaping sequences.
+
+Lemma~\ref{lem:compact-tube} extends to this setting.  For the converse, take cofinal compact exhaustions \((A_n)\) of \(X\) and \((C_n)\) of \(G_f\), and choose
+\[
+ x_n\in g^{-1}(K),
+ \qquad
+ f(x_n)\notin C_n\cup f\bigl(g^{-1}(K)\cap A_n\bigr).
+\]
+Then \((x_n)\) escapes the source and \(f(x_n)\) escapes every compact subset of \(G_f\).
+
+For nonconstant \(\alpha\in\Ocal(X)\), put \(\Omega=\alpha(X)\) and define
+\[
+ \Mcal_\alpha(X)=
+ \left\{b\in\Ocal(X):
+ \sup_{\alpha^{-1}(K)}|b|<\infty
+ \text{ for every }K\Subset\Omega\right\},
+\]
+with
+\[
+ \alpha^*\Ocal(\Omega)
+ =\{\psi\circ\alpha:\psi\in\Ocal(\Omega)\}.
+\]
+
+\begin{theorem}[Moderate-algebra characterization]\label{thm:moderate}
+Under the preceding compact-source-escape convention,
+\[
+ \alpha\text{ is an L-atom}
+ \quad\Longleftrightarrow\quad
+ \Mcal_\alpha(X)=\alpha^*\Ocal(\Omega).
+\]
+\end{theorem}
+
+\begin{proof}
+Every pullback \(\psi\circ\alpha\) lies in \(\Mcal_\alpha(X)\), because \(\psi\) is bounded on compact subsets of \(\Omega\).
+
+Assume that \(\alpha\) is an L-atom and let \(b\in\Mcal_\alpha(X)\).  By Theorem~\ref{thm:surjectivization}, choose \(H\in\Ocal(\Omega)\) such that \(F=H\circ\alpha+b\) maps \(X\) onto \(\C\).  Both summands are bounded on every compact \(\alpha\)-tube.  Since \(G_F=\C\), the compact-tube criterion makes \((F,\alpha)\) ordered.  Atomicity gives \(F=\Phi\circ\alpha\) for some \(\Phi\in\Ocal(\Omega)\), so \(b=(\Phi-H)\circ\alpha\).  Hence \(\Mcal_\alpha(X)\subseteq\alpha^*\Ocal(\Omega)\).
+
+Conversely, suppose the two algebras are equal and let \((f,\alpha)\) be ordered.  A constant \(f\) is a constant pullback.  If \(f\) is nonconstant, the compact-tube characterization gives \(f\in\Mcal_\alpha(X)=\alpha^*\Ocal(\Omega)\).  Thus \(\alpha\) is an L-atom.
+\end{proof}
+
+\begin{corollary}\label{cor:separators}
+On \(\D\), every \(b\in H^\infty(\D)\) is \(\alpha\)-moderate.  More generally, any \(b\in\Mcal_\alpha(\D)\) that separates a nontrivial \(\alpha\)-fiber yields an ordered surjective partner that does not factor through \(\alpha\).
+
+If \(F=H\circ\alpha+b\) is surjective onto \(\C\), then
+\[
+ (F,\alpha)\text{ is an ordered L-pair}
+ \quad\Longleftrightarrow\quad
+ b\in\Mcal_\alpha(\D).
+\]
+\end{corollary}
+
+\begin{proof}
+Bounded functions are bounded on every compact tube.  Since \(H\circ\alpha\) is bounded on every compact \(\alpha\)-tube, \(F(\alpha^{-1}(K))\) is bounded for every \(K\Subset\alpha(\D)\) exactly when \(b\) is bounded there.  Because \(G_F=\C\), boundedness is equivalent to relative compactness in the range.  Lemma~\ref{lem:compact-tube} gives the equivalence, and fiber separation prevents factorization.
+\end{proof}
+
+\begin{corollary}\label{cor:bounded-domains}
+If \(X\subset\C\) is a bounded plane domain and compact-source escape is used, then its L-atoms are exactly the univalent analytic functions.
+\end{corollary}
+
+\begin{proof}
+The coordinate function \(b(z)=z\) is bounded and separates every pair of distinct source points.  Apply Corollary~\ref{cor:separators} to a nonunivalent map; the univalent direction is immediate.
+\end{proof}
+
+\begin{corollary}\label{cor:proper}
+If \(X\subset\C\) is a plane domain and \(\alpha:X\to\alpha(X)\) is proper and nonunivalent, then \(\alpha\) is not an L-atom under the compact-source-escape convention.
+\end{corollary}
+
+\begin{proof}
+For \(K\Subset\alpha(X)\), the inverse image \(\alpha^{-1}(K)\) is compact.  Hence the coordinate function is \(\alpha\)-moderate and separates a nontrivial fiber.
+\end{proof}
+
+For a concrete unbounded-source example, take \(X=\C\), \(\alpha(z)=e^z\), and \(b(z)=e^{z/2}\).  If \(K\Subset\C^*\) and \(0<m\le|w|\le M\) on \(K\), then on \(\alpha^{-1}(K)\),
+\[
+ \sqrt m\le|b(z)|=\sqrt{|e^z|}\le\sqrt M.
+\]
+Thus \(b\) is \(\alpha\)-moderate, while
+\[
+ \alpha(z+2\pi i)=\alpha(z),
+ \qquad b(z+2\pi i)=-b(z)\ne b(z).
+\]
+Consequently \(e^z\) is not an L-atom under this separate convention.
+
+\begin{remark}[Scope]\label{rem:scope}
+Theorem~\ref{thm:moderate} does not classify L-atoms on every unbounded plane domain or open Riemann surface, and the chosen compact-source-escape convention is not asserted to be the unique interpretation of Rubel's general-domain addendum.  We make no claim of a geometric classification of \(\Mcal_\alpha(X)\), an effective algorithm, quantitative or optimal growth, finite order or finite valence, a nonplanar-target analogue, or a several-variable analogue of Theorem~\ref{thm:moderate}.  Earlier exploratory assertions concerning density or automatic infinite valence are not used and are not claimed.
+
+The exact quantifier in Theorem~\ref{thm:surjectivization} is: for every analytic \(b\), there exists \(H_b\in\Ocal(\alpha(X))\).  Corollary~\ref{cor:common-H} has the different order: there exists one \(H\) that works for every bounded analytic \(b\) on \(\D\).  One \(H\) cannot work for all analytic perturbations, since after \(H\) is fixed, the choice \(b=-H\circ\alpha+c\) makes the sum constant.
+\end{remark}
+
+\begin{remark}[Formalization status]
+A separate Lean~4 artifact is only a partial logical kernel: it checks the abstract facts that injectivity permits factorization through a literal image and that an eligible fiber separator obstructs such factorization.  It does not formalize the L-property, ordered L-pairs, compact tubes, Runge or Arakelian approximation, Rouch\'e's theorem, either surjectivization statement, Theorem~\ref{thm:main}, Theorem~\ref{thm:several-variable}, or the general-source results.
+\end{remark}
+
+
+\section{The several-variable counterexample}\label{sec:several-variable}
+
+We now give the proof of Theorem~\ref{thm:several-variable}.  Let \(n\ge2\).  A sequence \((x_j)\subset\C^n\) is \emph{boundary-approaching} when \(\lVert x_j\rVert\to\infty\), equivalently when it leaves every compact subset of \(\C^n\).  For an entire scalar function \(h\), put \(G_h=h(\C^n)\), and say that \(h\) has the L-property on \((x_j)\) when \(h(x_j)\) leaves every compact subset of \(G_h\).  An ordered pair \((g,\alpha)\) means that, on every such sequence, the L-property for \(g\) implies the L-property for \(\alpha\).  A nonconstant entire \(\alpha\) is an L-atom when every entire ordered partner \(g\) factors as \(g=\phi\circ\alpha\) with \(\phi\in\Ocal(G_\alpha)\).  Constant first partners are vacuously ordered and are constant pullbacks.
+
+\begin{lemma}[Compact tubes in \(\C^n\)]\label{lem:compact-tube-cn}
+Let \(Y\) be a \(\sigma\)-compact complex space, let \(\alpha:\C^n\to Y\) be a surjective holomorphic map, and let \(g:\C^n\to\C\) be nonconstant entire.  Give \(\alpha\) the L-property when \(\alpha(x_j)\) leaves every compact subset of \(Y\).  Then \((g,\alpha)\) is ordered if and only if \(g(\alpha^{-1}(K))\Subset G_g\) for every compact \(K\subseteq Y\).
+\end{lemma}
+
+\begin{proof}
+Assume the compact-tube condition.  If \(\alpha\) fails the L-property on a boundary-approaching sequence, then some compact \(K\subseteq Y\) contains infinitely many values \(\alpha(x_j)\).  On those indices, \(g(x_j)\) lies in a relatively compact subset of \(G_g\), so \(g\) also fails the L-property.  This is the contrapositive of orderedness.
+
+Conversely, suppose that \((g,\alpha)\) is ordered and that the condition fails for some compact \(K\subseteq Y\).  Choose a cofinal compact exhaustion \(C_1\Subset\operatorname{int}C_2\Subset\cdots\) of \(G_g\), and let \(B_j=\{z\in\C^n:\lVert z\rVert\le j\}\).  The set \(g(\alpha^{-1}(K)\cap B_j)\) is compact in \(G_g\).  Since \(g(\alpha^{-1}(K))\) is not contained in any compact subset of \(G_g\), choose \(x_j\in\alpha^{-1}(K)\) whose \(g\)-value lies outside this compact set and \(C_j\).  Then \(\lVert x_j\rVert>j\), the values \(g(x_j)\) leave every compact subset of \(G_g\), and all \(\alpha(x_j)\) lie in \(K\), contradicting orderedness.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:several-variable}]
+Fix \(n\ge2\) and \(2\le k\le n\).  The map \(p_k:\C^n\to\C\) is surjective and has the entire section \(s(c)=(c,1,\ldots,1,0,\ldots,0)\), whose first \(k\) coordinates have product \(c\).  Let \(g\) be an entire ordered partner.  If \(g\) is constant, then it is a constant pullback through \(p_k\).  Assume that \(g\) is nonconstant.  Lemma~\ref{lem:compact-tube-cn}, applied to the singleton \(\{c\}\), shows that \(g\) is bounded on every fiber of \(p_k\).
+
+For \(c\ne0\), the map
+\[
+ (u_1,\ldots,u_{k-1},v)
+ \longmapsto
+ \left(u_1,\ldots,u_{k-1},\frac{c}{u_1\cdots u_{k-1}},v\right)
+\]
+is a biholomorphism from \((\C^*)^{k-1}\times\C^{n-k}\) onto \(p_k^{-1}(c)\); when \(k=n\), the last factor is a point.  Every bounded holomorphic function on this product is constant.  Indeed, precomposition with the coordinatewise exponential covering of the \((\C^*)^{k-1}\) factors gives a bounded entire function on \(\C^{n-1}\), which is constant by iterated one-variable Liouville, and surjectivity of the covering gives constancy on the original product.  Hence \(g\) is constant on every nonzero fiber.
+
+Define \(\phi(c)=g(s(c))\).  The function \(\phi\) is entire.  On the nonempty open set \(\{p_k\ne0\}\), the points \(z\) and \(s(p_k(z))\) lie in the same nonzero fiber, so \(g(z)=\phi(p_k(z))\).  The entire functions \(g\) and \(\phi\circ p_k\) therefore agree on a nonempty open subset of connected \(\C^n\); the identity theorem gives equality everywhere, including on the singular zero fiber.  Thus every ordered partner descends through \(p_k\), and \(p_k\) is an L-atom.
+
+Finally, \(dp_k(0)=0\).  If \((p_k,f_2,\ldots,f_n):\C^n\to\C^n\) were a holomorphic automorphism, its differential at the origin would be invertible, but its first row would be zero.  This contradiction shows that \(p_k\) is not an automorphism coordinate and proves the theorem.
+\end{proof}
+
+The factorization step belongs to the right-factor framework studied by Eremenko and Rubel \cite{EremenkoRubel1996}; the direct proof is retained to make the monomial geometry and its connection to Problem~2.56 explicit.  A documented search through 5 August 2026 found no earlier source drawing this conclusion for that problem.  Accordingly, this is presented as an apparently unrecorded named-problem application of classical factorization and Liouville mechanisms, not as a second independent novelty claim or a new general monomial theorem; neither the mechanisms nor absolute historical priority are claimed.
+
+\printbibliography
+
+\end{document}

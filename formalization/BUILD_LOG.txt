@@ -1,0 +1,30 @@
+FT-2305055 LOGICAL-CORE BUILD RECEIPT
+DATE: 2026-08-05
+STATUS: PASS
+
+SCOPE:
+  Pure set-theoretic factorization and fiber-separation logic only.
+  No complex-analysis theorem and no L-atom theorem is formalized.
+
+TOOLCHAIN:
+  Lean (version 4.30.0, arm64-apple-darwin24.6.0,
+  commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+
+COMMAND:
+  lean FT2305055LogicalCore.lean
+
+RESULT:
+  Exit code: 0
+  Standard output: empty
+  Standard error: empty
+
+SOURCE PLACEHOLDER SCAN:
+  No declaration using `sorry`, `axiom`, or `opaque` was found.
+
+SOURCE SHA-256:
+  f2b581a3ef6c38d33a92cfb19aa05ffcb450c4067d456c81426cfadd0cd784ae
+
+NOTE:
+  This receipt is not evidence that Rubel's theorem, Runge approximation,
+  Rouché's theorem, or the manuscript's analytic argument is kernel checked.
+

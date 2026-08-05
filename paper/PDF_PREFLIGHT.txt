@@ -1,0 +1,30 @@
+PUBLIC_SAFE_PDF_PREFLIGHT
+
+Artifact: manuscript.pdf
+Date: 2026-08-05
+Verdict: PASS
+Pages: 6
+Page size: A4
+Encrypted: no
+Searchable text: yes
+Forms: none
+Attachments: none
+Author field: empty
+Embedded/subsetted fonts: 25
+Unicode mappings: present
+Undefined citations: 0
+Undefined references: 0
+Multiply defined labels: 0
+LaTeX errors: 0
+Overfull boxes: 0
+Visual inspection: all six pages PASS
+Clipping: none observed
+Overlaps: none observed
+Broken glyphs: none observed
+Malformed equations: none observed
+
+PDF SHA-256:
+a8006bc17aea5c84bb1c1b669270fc28be3a85a0ba214a440ee733aaeb5c6f93
+
+This is a public-safe restatement of the frozen preflight results. Private
+temporary-directory and runtime-helper paths have been removed.

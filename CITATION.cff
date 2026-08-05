@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this research release, cite it using the metadata below."
+title: "Rubel's L-atoms on the disk and a several-variable counterexample"
+type: software
+version: 1.0.0
+repository-code: "https://github.com/DannyExperiments/rubel-l-atoms"
+authors:
+  - name: "DannyExperiments"
+preferred-citation:
+  type: article
+  title: "Rubel's L-atoms on the disk and a several-variable counterexample"
+  authors:
+    - name: "DannyExperiments"
+  year: 2026
+  url: "https://github.com/DannyExperiments/rubel-l-atoms"
+keywords:
+  - complex analysis
+  - L-atoms
+  - univalent functions
+  - holomorphic approximation
+  - Runge theorem
+  - Arakelian approximation
+  - several complex variables

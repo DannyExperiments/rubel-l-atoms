@@ -1,0 +1,7 @@
+name = "FT2305055LogicalCore"
+version = "0.1.0"
+defaultTargets = ["FT2305055LogicalCore"]
+
+[[lean_lib]]
+name = "FT2305055LogicalCore"
+srcDir = "lean"

@@ -1,0 +1,46 @@
+name: PDF build
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "paper/manuscript.tex"
+      - "paper/references.bib"
+      - ".github/workflows/pdf.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "paper/manuscript.tex"
+      - "paper/references.bib"
+      - ".github/workflows/pdf.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SOURCE_DATE_EPOCH: "1785891600"
+      FORCE_SOURCE_DATE: "1"
+      TZ: UTC
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Remove the committed PDF before rebuilding
+        run: rm paper/manuscript.pdf
+      - name: Compile TeX and bibliography
+        uses: xu-cheng/latex-action@6549dc21effb2730855a1281407ecfcececc6c1b
+        with:
+          root_file: manuscript.tex
+          working_directory: paper
+          texlive_version: 2026
+          args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Upload the freshly built PDF
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rubel-l-atoms-paper
+          path: paper/manuscript.pdf
+          if-no-files-found: error
