@@ -1,6 +1,6 @@
-# v1.0.0 — draft release notes
+# v1.0.0 — release notes
 
-This candidate release records an AI-assisted proposed resolution of Rubel's
+This release records an AI-assisted proof resolving Rubel's
 Function Theory Problem 5.55 and a qualified negative answer to Problem 2.56
 under the manuscript's compact-escape convention.
 

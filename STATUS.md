@@ -53,8 +53,8 @@ function” to “an entire scalar function.” All theorem statements and proof
 are unchanged. The six-page PDF passed page-by-page visual inspection.
 
 The packaged build was reproduced byte-for-byte in the originating clean
-environment. This public candidate still requires a successful GitHub Actions
-replay before its repository gate can pass.
+environment and replayed successfully through the repository's protected
+GitHub Actions checks.
 
 ## Formalization
 
