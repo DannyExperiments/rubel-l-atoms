@@ -3,16 +3,8 @@ name: PDF build
 on:
   push:
     branches: [main]
-    paths:
-      - "paper/manuscript.tex"
-      - "paper/references.bib"
-      - ".github/workflows/pdf.yml"
   pull_request:
     branches: [main]
-    paths:
-      - "paper/manuscript.tex"
-      - "paper/references.bib"
-      - ".github/workflows/pdf.yml"
   workflow_dispatch:
 
 permissions:
