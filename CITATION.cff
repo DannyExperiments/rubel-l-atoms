@@ -3,6 +3,8 @@ message: "If you use this research release, cite it using the metadata below."
 title: "Rubel's L-atoms on the disk and a several-variable counterexample"
 type: software
 version: 1.0.0
+date-released: 2026-08-05
+doi: 10.5281/zenodo.21803853
 repository-code: "https://github.com/DannyExperiments/rubel-l-atoms"
 authors:
   - name: "DannyExperiments"
@@ -12,7 +14,8 @@ preferred-citation:
   authors:
     - name: "DannyExperiments"
   year: 2026
-  url: "https://github.com/DannyExperiments/rubel-l-atoms"
+  doi: 10.5281/zenodo.21803853
+  url: "https://doi.org/10.5281/zenodo.21803853"
 keywords:
   - complex analysis
   - L-atoms

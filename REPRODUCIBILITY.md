@@ -38,7 +38,7 @@ latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error manuscript
 The validated toolchain produced PDF SHA-256
 `a8006bc17aea5c84bb1c1b669270fc28be3a85a0ba214a440ee733aaeb5c6f93`.
 Different TeX distributions may produce a byte-different but visually
-equivalent PDF; GitHub Actions is the release-candidate clean-build gate.
+equivalent PDF; GitHub Actions provides the protected clean-build gate.
 
 ## Deterministic evidence bundle
 

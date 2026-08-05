@@ -1,6 +1,6 @@
-# v1.0.0 — draft release notes
+# v1.0.0 — release notes
 
-This candidate release records an AI-assisted proposed resolution of Rubel's
+This release records an AI-assisted proof resolving Rubel's
 Function Theory Problem 5.55 and a qualified negative answer to Problem 2.56
 under the manuscript's compact-escape convention.
 
@@ -29,6 +29,6 @@ The repository's partial Lean target formalizes only the abstract
 factorization/fiber-separation logic. Neither analytic theorem is
 proof-assistant verified.
 
-No DOI has been assigned in this draft. A DOI should be deposited only after
-the public repository, immutable tag, release assets, and final metadata have
-been independently verified.
+The immutable public release is archived at Zenodo under
+[`10.5281/zenodo.21803853`](https://doi.org/10.5281/zenodo.21803853). The DOI
+deposit points to the verified `v1.0.0` release and its frozen assets.

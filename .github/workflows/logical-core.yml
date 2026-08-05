@@ -3,14 +3,8 @@ name: Partial logical-core Lean check
 on:
   push:
     branches: [main]
-    paths:
-      - "formalization/**"
-      - ".github/workflows/logical-core.yml"
   pull_request:
     branches: [main]
-    paths:
-      - "formalization/**"
-      - ".github/workflows/logical-core.yml"
   workflow_dispatch:
 
 permissions:

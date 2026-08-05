@@ -200,9 +200,9 @@ def main() -> int:
         verify_privacy()
         verify_citation()
     except (AssertionError, OSError, UnicodeError, zipfile.BadZipFile, ValueError) as error:
-        print(f"VERIFY_PUBLIC_CANDIDATE: FAIL\n{error}", file=sys.stderr)
+        print(f"VERIFY_PUBLIC_RELEASE: FAIL\n{error}", file=sys.stderr)
         return 1
-    print("VERIFY_PUBLIC_CANDIDATE: PASS")
+    print("VERIFY_PUBLIC_RELEASE: PASS")
     return 0
 
 
