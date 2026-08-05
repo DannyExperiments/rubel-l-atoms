@@ -68,8 +68,10 @@ made.
 
 ## Release
 
-`PUBLIC_CANDIDATE_RUNNING`
+`PUBLIC_RELEASE_V1_0_0`
 
-The sanitized tree is prepared for private human review. Public visibility,
-an immutable release, DOI publication, and external problem-page notices
-remain separate owner-controlled steps.
+The sanitized repository is public. The immutable `v1.0.0` release and its
+verified assets are archived at
+[`10.5281/zenodo.21803853`](https://doi.org/10.5281/zenodo.21803853).
+Journal submission and any additional external problem-page notices remain
+separate owner-controlled steps.

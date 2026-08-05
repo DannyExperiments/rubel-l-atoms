@@ -20,7 +20,7 @@ The manifest and checksum ledger exclude themselves, build caches, and Git metad
 | `README.md` | 5556 | `b608c5cc7fc7a6057ae61525c834c41c8ca98eb4cd735b74fcab18e47686434e` |
 | `REPRODUCIBILITY.md` | 1295 | `65bd4c740a72a3645763e3a8a8cbad303e906a687174507c0da75d38f82dd175` |
 | `SECURITY.md` | 384 | `23bba7ef74a2cd47f5fe74d473dac09a56dce120297650483bf416c1ed6b048b` |
-| `STATUS.md` | 2855 | `afde67382c480d7eabbbe543f7d59f2835f078ef7316345e4990dfbbfb845b11` |
+| `STATUS.md` | 2948 | `768bd7f7b3dfd096ce4e822387b38c5d1b126573e31248e6d66d7a7055b53516` |
 | `audits/FINAL_MANUSCRIPT_AUDIT.md` | 1244 | `c4e34cdc2decabfb7bfd06a4a3e2698450996495b8573b8b8d5d8228fc845f76` |
 | `audits/LITERATURE_PRIORITY_AUDIT.md` | 1891 | `5a199746abae89e22c631cd66ac6a6bc627c93cfd8060979f58fb8a829ada191` |
 | `audits/MATHEMATICAL_AUDIT.md` | 1976 | `57532338c894580671804f104a866b192ad5dc06dcc9e52ec0a7db936813a8dc` |
@@ -42,8 +42,8 @@ The manifest and checksum ledger exclude themselves, build caches, and Git metad
 | `paper/manuscript.tex` | 27392 | `d76a606d85f3de1a34990b13ded7587c2e4f72d393c3d442aad958d29578af87` |
 | `paper/references.bib` | 1531 | `aeed239dc9079e6e3b11b8ef004ae7738d42d0dc7f174557d8173619e093bd1c` |
 | `proof/PROBLEM_AND_PROOF.md` | 3392 | `0c4a3c75127afbdf128e2be2f4e723e6e6f6046adca03eea7d98fca061288ab8` |
-| `release/EVIDENCE_BUNDLE.zip` | 427544 | `a06bc283bf7953b6611e3c68ff26c6fb7e154860217ce777cd6274183fe97811` |
-| `release/RELEASE_NOTES_v1.0.0.md` | 1196 | `0e467b0e616df203579e564e3afe8e2c71059beee5ad6bdddad08896712b9636` |
+| `release/EVIDENCE_BUNDLE.zip` | 427616 | `52f5abeb94e26fb96e69f40201d85dbbbf2216ddd431acd08d50f87d25db9ec2` |
+| `release/RELEASE_NOTES_v1.0.0.md` | 1218 | `8ddef7ce7a2b73b1b3eea42abb2a2f3efe81e50239505ae582111f35531cee07` |
 | `scripts/build_evidence_bundle.py` | 2288 | `460fdec64cb583907b893b338489e3863f416b0aa5c68e30d3c1100aa91959bc` |
 | `scripts/freeze_manifest.py` | 1532 | `ab29a17b736a8774ea2505a16e8f3c98e7fb53e9e97cf82f0bcfcdd2cdfd0b5b` |
 | `scripts/verify.sh` | 144 | `0026a51f3c061721ded55ee62492e8c9a30b0ebdafc99e707ff6dea41a5f1be0` |
