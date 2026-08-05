@@ -6,9 +6,9 @@ The manifest and checksum ledger exclude themselves, build caches, and Git metad
 | File | Bytes | SHA-256 |
 |---|---:|---|
 | `.gitattributes` | 45 | `87281b7fc1b6a009744ead7122bc753822fe7b0ea26bd7a9dd06fe4e83dcfc85` |
-| `.github/workflows/logical-core.yml` | 771 | `09af1fec10d5d73b920d7e3f3a91454da3b400049915ac42a38127d7258df571` |
-| `.github/workflows/pdf.yml` | 1285 | `e7e76fe1c4d361900dea3f24660274d03d8a27ce12f95e9ee66b73da710a5e79` |
-| `.github/workflows/verify.yml` | 418 | `40ac6df4dadd52deb0469bb8e4d1bcd574a0ba9fc0b065acd5ad8517f9c0e4d3` |
+| `.github/workflows/logical-core.yml` | 780 | `a176d00b09de4c1cb76c1f3cc8c90803575bb8250a5564dd1c5929df01568a9b` |
+| `.github/workflows/pdf.yml` | 1303 | `7afadb964df5d7b3cdfdaea4e13d898f0debc6fd4a15ad41d1f661256aa8cadd` |
+| `.github/workflows/verify.yml` | 427 | `67c48835d74bb4bbecdda3fc9a460648515425cc56cb7d1613ff09a2840e4ae6` |
 | `.gitignore` | 184 | `e94f96771048f2d2849c5d349cdeaa15ad1ebd88e628ae4c75baeeb40d0becdb` |
 | `AI_DISCLOSURE.md` | 935 | `d6c76930ab160ed922bd58c3d890dd0c9e4620a3c8029fac404380883f017242` |
 | `CITATION.cff` | 710 | `f6222ad38c75bc161c8700bbec58a7e563db09151c2eb740113dbe5dfc392611` |

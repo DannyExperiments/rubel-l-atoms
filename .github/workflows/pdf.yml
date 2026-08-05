@@ -28,7 +28,7 @@ jobs:
       TZ: UTC
     steps:
       - name: Check out repository
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Remove the committed PDF before rebuilding
         run: rm paper/manuscript.pdf
       - name: Compile TeX and bibliography
@@ -39,7 +39,7 @@ jobs:
           texlive_version: 2026
           args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
       - name: Upload the freshly built PDF
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           name: rubel-l-atoms-paper
           path: paper/manuscript.pdf
