@@ -11,6 +11,7 @@
 [Mathematical audit](audits/MATHEMATICAL_AUDIT.md) ·
 [Literature audit](audits/LITERATURE_PRIORITY_AUDIT.md) ·
 [Reproduce](REPRODUCIBILITY.md) ·
+[Status](STATUS.md) ·
 [Release v1.0.0](https://github.com/DannyExperiments/rubel-l-atoms/releases/tag/v1.0.0) ·
 [DOI](https://doi.org/10.5281/zenodo.21803853)
 
@@ -18,6 +19,14 @@ This repository proves that a nonconstant analytic function on the unit disk
 is an L-atom exactly when it is univalent, answering Function Theory Problem
 5.55 proposed by L. A. Rubel. Under the natural compact-escape interpretation
 on `C^n`, it also gives a negative answer to Hayman--Lingham Problem 2.56.
+
+## Explore the proof in 3D
+
+![Two opposite disk inputs move around a circle and map to the same square on the upper plane](visualization/proof.gif)
+
+Follow opposite points `s` and `−s` around the lower circle. Squaring sends both to the same point on the upper circle. A function of `z²` alone must agree at those inputs, whereas the proof’s partner `β(z) = H(z²) + z` separates them by `2s`. The picture shows the fiber obstruction. Constructing an ordered partner with the required range is the analytic step in the paper.
+
+[Download the offline 3D explorer](https://github.com/DannyExperiments/rubel-l-atoms/raw/refs/heads/main/visualization/explorer.zip) and open `index.html` to rotate the view and change the example. [View the explorer source](visualization/index.html).
 
 ## The two problems
 
