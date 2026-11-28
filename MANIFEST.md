@@ -17,7 +17,7 @@ The manifest and checksum ledger exclude themselves, build caches, and Git metad
 | `LICENSE_STATUS.md` | 289 | `7e6af279096d63358356b4c2182975e426b158fd37bbf76fc54908c421e0e482` |
 | `PROBLEM_AND_PROOF.md` | 3423 | `f26f7cb68a6a1da4553a45051f01729d914c6d75294dbf793dc59e3ff41411ab` |
 | `PROVENANCE.md` | 2120 | `faf1b7ece42438d0c03cf7a70ebb2f6321f40c87bbfaba39e986dabf856e98e5` |
-| `README.md` | 5556 | `b608c5cc7fc7a6057ae61525c834c41c8ca98eb4cd735b74fcab18e47686434e` |
+| `README.md` | 7102 | `d9269acbda58f4875024e2a835cbb4a641d725dddee7b012e16d45bcec78fe90` |
 | `REPRODUCIBILITY.md` | 1293 | `422fc1a9fb96c940722df472ba7c89fb303d76aeff7929e482fdb47cac625eb5` |
 | `SECURITY.md` | 384 | `23bba7ef74a2cd47f5fe74d473dac09a56dce120297650483bf416c1ed6b048b` |
 | `STATUS.md` | 2922 | `2d07c301fd509c6ac0670ac4199740eabb557f3e8b1666015dabd8c5ac27813a` |
@@ -48,3 +48,9 @@ The manifest and checksum ledger exclude themselves, build caches, and Git metad
 | `scripts/freeze_manifest.py` | 1532 | `ab29a17b736a8774ea2505a16e8f3c98e7fb53e9e97cf82f0bcfcdd2cdfd0b5b` |
 | `scripts/verify.sh` | 144 | `0026a51f3c061721ded55ee62492e8c9a30b0ebdafc99e707ff6dea41a5f1be0` |
 | `scripts/verify_repository.py` | 7311 | `670782ddc35fd9406a425ac2e752154d3d70b8125bfc5a3f66594dcab568b82c` |
+| `visualization/explorer.zip` | 4810 | `4cf63284d631de8c2a24d2c84cfabf455a30f21620d40ddd37abf5e17925f518` |
+| `visualization/index.html` | 33989 | `75f945c23e377b6687e9a04607ab77bc444a1449b1029412d74f6297622640e3` |
+| `visualization/monomial-explorer.zip` | 16736 | `e5d7d033a3a54a6abfec4151bea16a433ef6b9879553ed081e26afb13c8aed1d` |
+| `visualization/monomial.gif` | 346221 | `c1015f00c289b0b9da1fafc4a538bc4efcc93cf21130603b1245e8652e1059db` |
+| `visualization/monomial.html` | 131574 | `0c3cd939ae243632217e0cd9bebdbd2423f19e1a0b7f540fd55b815427a5aca7` |
+| `visualization/proof.gif` | 183802 | `f7da2fcdc4454c54a812bd3ea275e7416888461f9770815b9f694d5e73faac10` |
