@@ -28,6 +28,14 @@ Follow opposite points `s` and `−s` around the lower circle. Squaring sends bo
 
 [Download the offline 3D explorer](https://github.com/DannyExperiments/rubel-l-atoms/raw/refs/heads/main/visualization/explorer.zip) and open `index.html` to rotate the view and change the example. [View the explorer source](visualization/index.html).
 
+### The companion problem in several variables
+
+![Regular and singular fibers highlighted on the saddle of the real product map](visualization/monomial.gif)
+
+On the real slice of the complex map `p(z₁,z₂) = z₁z₂`, the blue curves mark a product level. At level zero they become the coordinate axes. Both complex partial derivatives vanish at the origin, which rules out a coordinate of a holomorphic automorphism. The proof that the same map is an L-atom uses its full complex fibers.
+
+[Download the offline product-map explorer](https://github.com/DannyExperiments/rubel-l-atoms/raw/refs/heads/main/visualization/monomial-explorer.zip) and open `index.html` to change the level. [View its source](visualization/monomial.html).
+
 ## The two problems
 
 Problem 5.55 appears in J. M. Anderson, K. F. Barth, and D. A. Brannan,
